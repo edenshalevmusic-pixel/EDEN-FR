@@ -1,0 +1,54 @@
+# Build outputs
+build/
+cmake-build-*/
+
+# IDE files
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln
+*.vcxproj*
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temp/debug images
+grid_overlay.png
+overlay.png
+roof_area.png
+new_wheels_debug.png
+
+# Intermediate image processing outputs
+car_body.png
+car_processed.png
+car_original.jpg
+wheel_front.png
+wheel_front_final.png
+wheel_rear.png
+wheel_rear_final.png
+
+# Diagnostic/scanning scripts (temp tools)
+scan_*.py
+crop_roof.py
+inspect_new.py
+
+# Test files
+test.c
+test.exe
+
+# Python venv
+venv/
+
+# Visual Studio build tools installer
+vs_buildtools.exe
+
+# Python cache
+__pycache__/
+*.pyc
+
+# JUCE (external dependency, not included)
+# JUCE7 is expected at C:/JUCE7
